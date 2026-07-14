@@ -37,7 +37,7 @@ def change_style(attribs, **kwargs):
             if k not in attribs['style']:
                 attribs['style'] += f";{k}={v};"
             else:
-                regexp = f"{k}=[#]?\w*;"
+                regexp = f"{k}=[#]?\\w*;"
                 attribs['style'] = re.sub(regexp,f"{k}={v};",attribs['style'])
 #TODO: if necessary combine these methods in the future
 #add **kwargs to provide capability of changing existing text attributes
